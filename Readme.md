@@ -1,85 +1,91 @@
 <a name="top"></a>
 
-<!-- HEADER: switches between a sunny day and a starry night based on the viewer's GitHub theme -->
+<!-- ═══════════════ HEADER (day / night switches with GitHub theme) ═══════════════ -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1B1F3B,55:2E3A6B,100:4B3F72&height=210&section=header&text=Syno%27s%20Farm&fontSize=46&fontColor=FFD54F&animation=fadeIn&fontAlignY=38&desc=%E2%9C%A8%20night%20shift%20%E2%80%A2%20coding%20by%20starlight%20%E2%9C%A8&descSize=15&descColor=F5DEB3&descAlignY=60"/>
-  <img width="100%" alt="Syno's Farm header" src="https://capsule-render.vercel.app/api?type=waving&color=0:87CEEB,55:BFE8F7,100:8BC34A&height=210&section=header&text=Syno%27s%20Farm&fontSize=46&fontColor=5C3A21&animation=fadeIn&fontAlignY=38&desc=%F0%9F%8C%BB%20sunny%20day%20%E2%80%A2%20growing%20web%20apps%20%F0%9F%8C%BB&descSize=15&descColor=5C3A21&descAlignY=60"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&color=0:1B1F3B,50:2E3A6B,100:4B3F72&height=240&section=header&text=SYNO%27S%20FARM&fontSize=54&fontColor=FFD54F&animation=twinkling&fontAlignY=40&desc=night%20shift%20%E2%80%A2%20coding%20under%20the%20stars&descSize=16&descColor=F5DEB3&descAlignY=62"/>
+  <img width="100%" alt="Syno's Farm" src="https://capsule-render.vercel.app/api?type=venom&color=0:87CEEB,50:BFE8F7,100:8BC34A&height=240&section=header&text=SYNO%27S%20FARM&fontSize=54&fontColor=5C3A21&animation=twinkling&fontAlignY=40&desc=sunny%20day%20%E2%80%A2%20growing%20web%20apps%20%26%20creative%20projects&descSize=16&descColor=5C3A21&descAlignY=62"/>
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=14&duration=3500&pause=1200&color=5C3A21&center=true&vCenter=true&width=720&height=50&lines=Hi%2C+I'm+Syno+%F0%9F%8C%B1;Web+Developer+%26+Graphic+Designer;Building+Clean+UI+%26+Scalable+Systems;Another+day+on+the+farm...+let's+ship+it!" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=13&duration=3500&pause=1200&color=5C3A21&center=true&vCenter=true&width=760&height=50&lines=Hi%2C+I'm+Syno+%F0%9F%8C%B1;Web+Developer+%26+Graphic+Designer;Filmmaker+%E2%80%A2+Creative+Technologist;Building+Clean+UI+%26+Scalable+Systems;Another+day+on+the+farm...+let's+ship+it!" alt="typing"/>
 </p>
 
-<!-- GAME MENU: clickable tabs that jump to each section -->
+<!-- ═══════════════ HUD BAR ═══════════════ -->
 <p align="center">
-  <a href="#farmer"><img src="https://img.shields.io/badge/%F0%9F%A7%91%E2%80%8D%F0%9F%8C%BE_Farmer-5C3A21?style=for-the-badge&labelColor=8B5A2B" alt="Farmer"/></a>
-  <a href="#quests"><img src="https://img.shields.io/badge/%F0%9F%93%9C_Quests-5C3A21?style=for-the-badge&labelColor=8B5A2B" alt="Quests"/></a>
-  <a href="#inventory"><img src="https://img.shields.io/badge/%F0%9F%8E%92_Inventory-5C3A21?style=for-the-badge&labelColor=8B5A2B" alt="Inventory"/></a>
-  <a href="#skills"><img src="https://img.shields.io/badge/%E2%AD%90_Skills-5C3A21?style=for-the-badge&labelColor=8B5A2B" alt="Skills"/></a>
-  <a href="#mail"><img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F_Mailbox-5C3A21?style=for-the-badge&labelColor=8B5A2B" alt="Mailbox"/></a>
+  <img src="https://img.shields.io/badge/%F0%9F%93%85_Day-Always_Shipping-6AAB3E?style=flat-square&labelColor=5C3A21"/>
+  <img src="https://img.shields.io/badge/%E2%9A%A1_Energy-Caffeinated-F2B632?style=flat-square&labelColor=5C3A21"/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%B0_Gold-Infinite_Ideas-D9822B?style=flat-square&labelColor=5C3A21"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8C%A4%EF%B8%8F_Weather-Clear_Skies-87CEEB?style=flat-square&labelColor=5C3A21"/>
+  <img src="https://img.shields.io/badge/%F0%9F%A4%9D_Status-Open_to_Collabs-8BC34A?style=flat-square&labelColor=5C3A21"/>
 </p>
+
+<!-- ═══════════════ TOWN MAP (NAV) ═══════════════ -->
+<table align="center">
+<tr>
+<td align="center"><a href="#farmer"><b>🧑‍🌾<br>Farmer<br>Card</b></a></td>
+<td align="center"><a href="#store"><b>🏪<br>General<br>Store</b></a></td>
+<td align="center"><a href="#inventory"><b>🎒<br>Inventory</b></a></td>
+<td align="center"><a href="#skills"><b>⭐<br>Skills</b></a></td>
+<td align="center"><a href="#museum"><b>🏛️<br>Museum</b></a></td>
+<td align="center"><a href="#calendar"><b>📅<br>Calendar</b></a></td>
+<td align="center"><a href="#board"><b>📌<br>Bulletin<br>Board</b></a></td>
+<td align="center"><a href="#stats"><b>📊<br>Farm<br>Stats</b></a></td>
+<td align="center"><a href="#mail"><b>✉️<br>Mailbox</b></a></td>
+</tr>
+</table>
 
 ---
 
 <a name="farmer"></a>
-## 🌾 Farmer Profile
-
-> 💬 **Syno:** *"Welcome to my farm! Grab a seat by the campfire — there's always something growing here."*
-
-| | |
-|---|---|
-| 🧑‍🌾 **Name** | Syno |
-| 🏡 **Farm Type** | Web Dev + Graphic Design + Filmmaking |
-| 🌤️ **Today's Weather** | Sunny with a 100% chance of shipping features |
-| 🎶 **Favorite Season** | Whichever one has fewer bugs |
-
-<br>
-
-<a name="quests"></a>
-## 📜 Quest Log
+## 🧑‍🌾 Farmer Card
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-### 🌻 Current Quest
-**Building web apps, admin dashboards & creative projects** that mix clean UI with solid functionality.
+> 💬 **Syno:** *"Welcome to the farm! I plant ideas, water them with code, and harvest working products. Pull up a chair — there's always something growing."*
 
-</td>
-<td width="50%" valign="top">
+I'm a **web developer & graphic designer** who loves mixing **clean, thoughtful UI** with **solid, scalable functionality**. I build web apps, admin dashboards and creative projects — and I'm constantly leveling up my engineering skills to make them faster, cleaner and ready to grow.
 
-### 🌺 Co-op Invitation
-Looking to team up on **web dev projects, creative tech ideas & startup-style products.**
+Outside of code I work in **filmmaking & visual creation**, which shapes how I think about design: every screen should tell a story and every interaction should feel good.
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="40%" valign="top">
 
-### 🌷 Help Wanted Board
-Need a hand with **system architecture decisions, backend optimization & scaling projects properly.**
-
-</td>
-<td width="50%" valign="top">
-
-### 🌼 Skill Training
-Leveling up **advanced JavaScript, React patterns, backend logic** & overall software engineering.
+| 📇 **Profile** | |
+|---|---|
+| **Name** | Syno |
+| **Class** | Full-Stack Farmer 🌾 |
+| **Specialty** | Web apps & dashboards |
+| **Side Quests** | Design · Film · Creative tech |
+| **Origin Story** | Minecraft command blocks |
+| **Currently** | Leveling up JS, React & backend |
+| **Status** | 🟢 Open to collabs |
 
 </td>
 </tr>
 </table>
 
-💬 **Ask me about:** web development · UI/UX design · filmmaking · creative workflows · turning ideas into real projects
+### 🌱 My Farming Process
+*Every project grows through the same five stages:*
 
-<details>
-<summary><b>🎁 Click to open the secret chest...</b></summary>
+| 🌰 Seed | 🌱 Sprout | 🌿 Growing | 🌻 Harvest | 💰 Sell |
+|:---:|:---:|:---:|:---:|:---:|
+| **Plan**<br>Goals, users & scope | **Design**<br>Wireframes, UI & style | **Build**<br>Frontend + backend logic | **Test**<br>Debug, optimize, polish | **Ship**<br>Deploy, monitor, iterate |
+
 <br>
 
-⚡ **Fun fact:** I started learning logic through **Minecraft command blocks** and now build real-world applications 🚀
+<a name="store"></a>
+## 🏪 Pierre's General Store *(What I Offer)*
 
-*(Yes, I know — wrong game. Redstone and crops have more in common than you think.)*
-
-</details>
+| 🛒 Item | 📖 Description | 🔧 Made With |
+|---|---|---|
+| **🌐 Web Apps** | Responsive, fast, user-friendly applications built from scratch | React · Next.js · Tailwind · Vite |
+| **🧰 Admin Dashboards** | Data-driven panels with auth, CRUD, tables & analytics | Node · Express · Supabase · PostgreSQL |
+| **⚙️ Backend & APIs** | Clean REST APIs, database design and optimization | Node.js · Bun · MongoDB · MySQL |
+| **🎨 UI/UX & Graphic Design** | Interfaces, branding, social visuals and layouts | Photoshop · Illustrator |
+| **🎬 Video & Motion** | Editing, motion graphics and filmmaking work | Premiere Pro · After Effects · Blender |
+| **🚀 Deployment** | Getting your project live and keeping it healthy | Vercel · Netlify · Cloudflare · GCP |
 
 <br>
 
@@ -89,75 +95,209 @@ Leveling up **advanced JavaScript, React patterns, backend logic** & overall sof
 *Click a tab to open your backpack:*
 
 <details open>
-<summary><b>🌱 Frontend Seeds</b></summary>
+<summary><b>🌱 Frontend Seeds</b> — what players see and touch</summary>
 <br>
-<p>
+
 <img src="https://skillicons.dev/icons?i=html,js,ts,react,nextjs,tailwind,vite&perline=7" alt="Frontend"/>
-</p>
+
+`HTML` · `JavaScript` · `TypeScript` · `React` · `Next.js` · `Tailwind CSS` · `Vite`
+
 </details>
 
 <details>
-<summary><b>⛏️ Backend Tools</b></summary>
+<summary><b>⛏️ Backend Tools</b> — the machinery under the hood</summary>
 <br>
-<p>
+
 <img src="https://skillicons.dev/icons?i=nodejs,express,php,java,bun,postman&perline=6" alt="Backend"/>
-</p>
+
+`Node.js` · `Express` · `PHP` · `Java` · `Bun` · `Postman`
+
 </details>
 
 <details>
-<summary><b>🪣 Storage Chests (Databases)</b></summary>
+<summary><b>🪣 Storage Chests</b> — where the data lives</summary>
 <br>
-<p>
+
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,postgres,supabase&perline=5" alt="Databases"/>
-</p>
+
+`MongoDB` · `MySQL` · `SQLite` · `PostgreSQL` · `Supabase`
+
 </details>
 
 <details>
-<summary><b>🚜 Delivery Wagons (Hosting & Cloud)</b></summary>
+<summary><b>🚜 Delivery Wagons</b> — hosting & cloud</summary>
 <br>
-<p>
+
 <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,gcp&perline=4" alt="Hosting"/>
-</p>
+
+`Vercel` · `Netlify` · `Cloudflare` · `Google Cloud`
+
 </details>
 
 <details>
-<summary><b>🎨 Artisan Workshop (Creative Tools)</b></summary>
+<summary><b>🎨 Artisan Workshop</b> — design & film tools</summary>
 <br>
-<p>
+
 <img src="https://skillicons.dev/icons?i=ps,ai,ae,pr,blender&perline=5" alt="Creative"/>
-</p>
+
+`Photoshop` · `Illustrator` · `After Effects` · `Premiere Pro` · `Blender`
+
 </details>
 
 <br>
 
 <a name="skills"></a>
-## ⭐ Skills
+## ⭐ Skills & Professions
 
 ```
-🌾 Farming   (Web Development)    Lv 8  🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜
-🌿 Foraging  (UI/UX & Design)     Lv 8  🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜
-⛏️ Mining    (Backend Logic)      Lv 5  🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜
-🎣 Fishing   (Filmmaking)         Lv 6  🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
-⚔️ Combat    (Debugging)          Lv 7  🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜
+🌾 Farming   (Web Development)    Lv 8   🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜
+🌿 Foraging  (UI/UX & Design)     Lv 8   🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜
+⛏️ Mining    (Backend Logic)      Lv 5   🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜
+🎣 Fishing   (Filmmaking)         Lv 6   🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜
+⚔️ Combat    (Debugging)          Lv 7   🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜
+🧪 Alchemy   (System Design)      Lv 4   🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜
 ```
-<sub>Levels are my honest self-rating — still grinding for that Lv 10 Master profession! 🏆</sub>
+
+| 🏅 Profession | 🔓 Unlocked At | 💡 What it means |
+|---|---|---|
+| **Artisan** | Lv 5 | Turning raw ideas into polished, finished products |
+| **Tiller** | Lv 8 | Strong frontend craft, from layout to interaction |
+| **Scout** | Lv 8 | An eye for UI/UX details most people miss |
+| **Master Architect** | *Lv 10 (in progress)* | Scalable system design & backend mastery |
 
 <br>
 
+<a name="museum"></a>
+## 🏛️ The Museum *(Featured Projects)*
+
+> 🛠️ **Edit me!** Replace the placeholders below with your real repos. Pin cards update automatically.
+
+<!--
+  Copy this block once per project and swap REPO_NAME:
+
+  <a href="https://github.com/allvexnation/REPO_NAME">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=allvexnation&repo=REPO_NAME&bg_color=F5DEB3&title_color=5C3A21&text_color=5C3A21&icon_color=D9822B&border_color=8B5A2B"/>
+  </a>
+-->
+
+| 🖼️ Artifact | 📖 What it is | 🧰 Tech | 🔗 Link |
+|---|---|---|---|
+| **Project Name #1** | Admin dashboard with auth, analytics and CRUD | `React` `Node` `Supabase` | [View](https://github.com/allvexnation) |
+| **Project Name #2** | Responsive web app with clean UI | `Next.js` `Tailwind` | [View](https://github.com/allvexnation) |
+| **Project Name #3** | Creative / film / design showcase | `Premiere` `After Effects` | [View](https://instagram.com/allvexnation1) |
+
+<br>
+
+<a name="calendar"></a>
+## 📅 Farm Calendar *(Learning Roadmap)*
+
+| 🌸 Spring | ☀️ Summer | 🍂 Fall | ❄️ Winter |
+|:---:|:---:|:---:|:---:|
+| **Plant the basics**<br>Advanced JavaScript<br>(closures, async, patterns) | **Grow the crops**<br>React patterns<br>(hooks, state, composition) | **Harvest season**<br>Backend logic & optimization<br>(queries, caching, APIs) | **Plan the farm**<br>System architecture<br>& scaling projects properly |
+
+### 🎯 Quest Checklist
+- [x] Learned logic through Minecraft command blocks
+- [x] Built web apps and admin dashboards
+- [x] Combined design, film and code into one workflow
+- [ ] Master advanced JavaScript
+- [ ] Level up React patterns
+- [ ] Optimize backend performance
+- [ ] Make confident architecture decisions
+- [ ] Scale a project to real users
+
+<br>
+
+<a name="board"></a>
+## 📌 Bulletin Board
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🌺 Co-op Invitation
+I'd love to team up on:
+- Web development projects
+- Creative tech ideas
+- Startup-style products
+
+</td>
+<td width="33%" valign="top">
+
+### 🌷 Help Wanted
+I'm looking for guidance on:
+- System architecture decisions
+- Backend optimization
+- Scaling projects properly
+
+</td>
+<td width="33%" valign="top">
+
+### 💬 Ask Me About
+- Web development
+- UI/UX design
+- Filmmaking
+- Creative workflows
+- Turning ideas into real projects
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>❓ Villager FAQ — how do we work together?</b></summary>
+<br>
+
+**How do I start a project with you?**
+Send a short message with your idea, goals and timeline. We'll shape the scope together.
+
+**Can you handle both design and code?**
+Yes. I design the interface and build it, so nothing gets lost in translation.
+
+**Do you do collaborations or only client work?**
+Both! Startup-style products and creative tech experiments are my favorite.
+
+**What if I only need part of it?**
+Totally fine. Design only, frontend only, or just a backend fix — pick what you need.
+
+</details>
+
+<details>
+<summary><b>🎁 Secret chest — fun fact</b></summary>
+<br>
+
+⚡ I started learning logic through **Minecraft command blocks** and now build real-world applications 🚀
+
+*(Wrong game, I know — but redstone and crop rotation have more in common than you'd think.)*
+
+</details>
+
+<br>
+
+<a name="stats"></a>
 ## 📊 Farm Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=allvexnation&show_icons=true&hide_border=false&include_all_commits=false&count_private=false&title_color=5C3A21&text_color=5C3A21&icon_color=D9822B&bg_color=F5DEB3&border_color=8B5A2B" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allvexnation&layout=compact&hide_border=false&title_color=5C3A21&text_color=5C3A21&bg_color=F5DEB3&border_color=8B5A2B" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=allvexnation&show_icons=true&hide_border=false&include_all_commits=false&count_private=false&title_color=5C3A21&text_color=5C3A21&icon_color=D9822B&bg_color=F5DEB3&border_color=8B5A2B" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=allvexnation&layout=compact&hide_border=false&title_color=5C3A21&text_color=5C3A21&bg_color=F5DEB3&border_color=8B5A2B" alt="languages"/>
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=allvexnation&background=F5DEB3&border=8B5A2B&stroke=8B5A2B&ring=6AAB3E&fire=D9822B&currStreakNum=5C3A21&sideNums=5C3A21&currStreakLabel=5C3A21&sideLabels=5C3A21&dates=8B5A2B" alt="GitHub streak"/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=allvexnation&background=F5DEB3&border=8B5A2B&stroke=8B5A2B&ring=6AAB3E&fire=D9822B&currStreakNum=5C3A21&sideNums=5C3A21&currStreakLabel=5C3A21&sideLabels=5C3A21&dates=8B5A2B" alt="streak"/>
 </p>
 
-<!-- OPTIONAL: the snake "eats" your contributions. Needs the workflow file in .github/workflows/snake.yml
+### 🏆 Achievements
 <p align="center">
-  <img src="https://raw.githubusercontent.com/allvexnation/allvexnation/output/github-snake.svg" alt="Contribution snake"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=allvexnation&theme=flat&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" alt="trophies"/>
+</p>
+
+### 📈 Contribution Activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=allvexnation&bg_color=F5DEB3&color=5C3A21&line=6AAB3E&point=D9822B&area=true&area_color=8BC34A&hide_border=true" alt="activity graph"/>
+</p>
+
+<!-- OPTIONAL SNAKE: add snake.yml to .github/workflows/, run it once, then uncomment
+<p align="center">
+  <img src="https://raw.githubusercontent.com/allvexnation/allvexnation/output/github-snake.svg" alt="snake"/>
 </p>
 -->
 
@@ -166,14 +306,15 @@ Leveling up **advanced JavaScript, React patterns, backend logic** & overall sof
 <a name="mail"></a>
 ## ✉️ Mailbox
 
-> 📬 *You've got mail! Drop me a message — I reply faster than crops grow.*
+> 📬 *You've got mail! Send me a letter — I reply faster than parsnips grow.*
 
 <p>
-  <a href="https://instagram.com/allvexnation1"><img src="https://img.shields.io/badge/Instagram-allvexnation1-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=5C3A21" alt="Instagram"/></a>
-  <a href="mailto:jhonjaimeladines17@outlook.com"><img src="https://img.shields.io/badge/Email-Send%20a%20Letter-F2B632?style=for-the-badge&logo=microsoftoutlook&logoColor=5C3A21&labelColor=5C3A21" alt="Email"/></a>
+  <a href="mailto:jhonjaimeladines17@outlook.com"><img src="https://img.shields.io/badge/Email-Send_a_Letter-F2B632?style=for-the-badge&logo=microsoftoutlook&logoColor=5C3A21&labelColor=5C3A21" alt="Email"/></a>
+  <a href="https://instagram.com/allvexnation1"><img src="https://img.shields.io/badge/Instagram-@allvexnation1-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=5C3A21" alt="Instagram"/></a>
+  <a href="https://github.com/allvexnation"><img src="https://img.shields.io/badge/GitHub-allvexnation-6AAB3E?style=for-the-badge&logo=github&logoColor=white&labelColor=5C3A21" alt="GitHub"/></a>
 </p>
 
-### 🍀 Today's Luck: Daily Dev Quote
+### 🍀 Today's Luck — Daily Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=vue)
 
 ---
@@ -183,7 +324,7 @@ Leveling up **advanced JavaScript, React patterns, backend logic** & overall sof
 </p>
 
 <p align="center">
-  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=allvexnation&icon=0&color=6AAB3E" alt="Visitor count"/></a>
+  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=allvexnation&icon=0&color=6AAB3E" alt="visitors"/></a>
 </p>
 
 <picture>
